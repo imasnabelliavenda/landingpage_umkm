@@ -1,6 +1,6 @@
 "use client"
-import { HeaderVariant, FooterVariant, CardVariant } from "lumishade-ui"
-import { Instagram, ChefHat, Phone, MapPinned } from "lucide-react";
+import { HeaderVariant, FooterVariant, CardVariant, ButtonVariant } from "lumishade-ui"
+import { Instagram, ChefHat, Phone, MapPinned, MoveRight } from "lucide-react";
 import { 
   DashboardContainer,
   HeroSection,
@@ -48,7 +48,6 @@ export default function Page() {
       />
 
       <DashboardContainer>
-        {/* Hero Section */}
         <HeroSection>
           <DashboardTitle>
             SWNA MieTime
@@ -57,6 +56,13 @@ export default function Page() {
             Tempat menikmati mie dengan rasa yang konsisten dan pedas yang bisa kamu sesuaikan.
             Dari mie level favorit, seblak gurih, sampai seafood pedas dengan bumbu khas SWNA.
           </DashboardSubtitle>
+
+          <ButtonVariant 
+            variant="rotate" 
+            theme="red" 
+            label="Lihat Menu"
+            onClick={() => router.push("/makanan")} 
+          />
         </HeroSection>
 
         <FullWidthHeader>
@@ -72,10 +78,8 @@ export default function Page() {
           </SectionHeaderContent>
         </FullWidthHeader>
 
-        {/* Best Seller Content - Kembali ke container normal */}
         <BestSellerContent>
           <MenuGrid>
-            {/* Mie Level */}
             <CustomCardWrapper>
               <CardVariant
                 variant="float"
@@ -87,7 +91,6 @@ export default function Page() {
               />
             </CustomCardWrapper>
 
-            {/* Seblak */}
             <CustomCardWrapper>
               <CardVariant
                 variant="float"
@@ -99,7 +102,6 @@ export default function Page() {
               />
             </CustomCardWrapper>
 
-            {/* Seafood Pedas */}
             <CustomCardWrapper>
               <CardVariant
                 variant="float"
